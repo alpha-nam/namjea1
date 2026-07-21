@@ -82,11 +82,11 @@
         <h2>🎓 대학별 대입 정보 아카이브</h2>
       </div>
       <div class="premium-section">
-        <a href="#" id="integratedLinkBtn" target="_blank" class="btn-premium-unique">
+        <a href="susi-guide-2027.html" id="integratedLinkBtn" target="_blank" class="btn-premium-unique">
           <i class="fa-solid fa-file-shield"></i>
           <div style="text-align: left;">
             <span class="premium-label">본교 자체 제작</span>
-            2025~2023 수시 입결 통합자료
+            2027학년도 수시모집 지원참고표
           </div>
         </a>
       </div>
@@ -131,9 +131,6 @@
         .then(res => res.json())
         .then(result => {
           if (result.error) throw new Error(result.error);
-          const btn = document.getElementById('integratedLinkBtn');
-          if (result.integratedLink) btn.href = result.integratedLink;
-          else btn.style.display = 'none';
           renderTable(result.tableData);
         })
         .catch(err => {
